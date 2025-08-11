@@ -1,0 +1,24 @@
+# Core Haystack dependencies
+farm-haystack==1.21.2
+haystack-ai==0.1.0
+
+# Document processing
+python-docx==0.8.11
+PyPDF2==3.0.1
+pandas==2.1.4
+openpyxl==3.1.2
+
+# NLP and ML
+transformers==4.36.2
+torch==2.1.2
+sentence-transformers==2.2.2
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+loguru==0.7.2
+click==8.1.7
+
+# Optional: for advanced features
+spacy==3.7.2
+nltk==3.8.1

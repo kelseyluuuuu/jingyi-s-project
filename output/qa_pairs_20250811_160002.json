@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T16:00:02.539413",
+    "total_qa_pairs": 6,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? :   :  -  -  -  :  -  - , - :   :     :  :    :     :    (/)   (),                      \"\" :      ()     (),,  ()    ()  :    ()  OSM (Objective, Strategy, Measurement) ,  ,    OSM     OSM    :    OSM           OSM       OSM      OSM      OSM    OSM",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ":? : - ! : -  - ,? - ? :? : - ? : - ,? :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": ": ? :  - ? :  - ? :  - ,? :  - ? :  -  -  (/)(),, - ,,( &),,, - ,, ( &),,,,,,,     OSM (Objective, Strategy, Measurement) ,, - (Objective),, -  (Objective),,(Strategy),,(Measurement) :     :   :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : ;    MTDuv>=5,MTD; : 5      MTD,: : 5                                       ,                                  ,                                            ,                           /                          ,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_7"
+    },
+    {
+      "question": "活动的主要影响因素是什么？",
+      "answer": ": ;      MTDuv>=5,MTD; : 5       MTD,:: 5          ,: 5              ,/     ,/     ,/",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_7"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "chinese_example.txt",
+      "chunk_id": "chunk_7"
+    }
+  ]
+}

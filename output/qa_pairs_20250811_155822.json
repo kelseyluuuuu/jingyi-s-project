@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T15:58:22.701180",
+    "total_qa_pairs": 3,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "What regions have high PK penetration?",
+      "answer": "[Region29] & [Region27]",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "What are the regions with the least PK penetration for a year?",
+      "answer": "[RegionGroup4] regions",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "What are the regions that have a long term decline in PK penetration?",
+      "answer": "[RegionGroup4] regions",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    }
+  ]
+}

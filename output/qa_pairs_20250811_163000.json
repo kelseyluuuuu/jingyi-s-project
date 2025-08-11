@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T16:30:00.922166",
+    "total_qa_pairs": 0,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": []
+}

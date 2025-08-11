@@ -1,0 +1,525 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T15:48:35.946282",
+    "total_qa_pairs": 64,
+    "pipeline_config": {
+      "chunk_size": 300,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 2
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": "分析显示：背景 - 鉴于流量红利消退与获客成本攀升，直播公会亟需构建精细化运营体系。核心在于优化指标体系，建立实时问题识别机制，并统一日常经营诊断的标准分析框架。 - 本文聚焦在直播供给视角，回答以下问题： - 当下公会最需要解决哪些问题，关注哪些核心指标？ - 如何从指标监控中发现问题？ 直播公会核心指标体系 直播公会核心目标：“在可控的成本下，实现直播公会营收持续健康、且高于大盘增速的增长。” 拆解思路...",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "指标的主要影响因素是什么？",
+      "answer": ": ? .:  :    ,    ,    ,          ,        .",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": "分析显示：： - “营收增长” 的结果源于足够的供给。一方面需要足够多、足够好的生产者（公会/主播）生产（内容），另一方面需要将供给高效地转化为收入，即提升“变现效率”。 - 基于第一性原理，围绕直播公会的核心目标，从供给角度（公会&公会主播）拆解具体过程动作，明确相应可衡量指标，并结合组织分工，明确关键提升目标。 - 基于公式拆解，识别对结果指标影响的具体过程指标和动作。 - 指标体系采用 OSM (Ob...",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "指标的主要影响因素是什么？",
+      "answer": ": ? : -",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ":?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_3"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ":",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_3"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": :  : : : : : :  : : :  :  :  :    : :  :  :  :   :     : :  : :  :    :  :   :  :  :   :   :  :     :  :  :  :     :  :     :  :   :   :   :     :    :    :   :  :   :  :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_4"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":: - : - P/,or,or - ,: - : - : - : - : - : - : - 50%,;(vpn,) - :,, - : - : - :,, - K - &,,,,() () - UV",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_4"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :  : :  : : :  :  :  : :  : : :  - : : :  : :   :  :  :  :  :     : :  :  :   :   :  :  : :  :  :  :    :   :    : : : : : :   : :  :  :  :   :  :   :  : :  :   : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_5"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":   :                                                  .",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_5"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ": ? : ,,, : ,, : ,,,,,,()()  UV: : ,,,,()()  : :,,,,,,,,,()  :  :,,,,,, : : :  : ,  : :   :,  :  : :  :   :   :     :  : :  :    :     :  :   :     :  :    :   :     :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_6"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? : , , , , ,    : ,    :  : , : , ,  :   : , ,        :             : , , ,     : , ,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_6"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ": ? : : ? : : : : : : : : : : : : : : : : : : : : : : : : : : : :  : : : : : : : : : : : : : : : : :  : :   : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_7"
+    },
+    {
+      "question": "下降的主要影响因素是什么？",
+      "answer": ": :  :  & : :  :    :      :    :                            :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_7"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; : ; :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_8"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ":; :10,7,; :,; :,; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :; :,; :; :; :; :; :; :; :; :; :; :; :; :;",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_8"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": "Demo:TH 7",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_9"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_9"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_10"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": "-  - 71.9pp(8.4%>6.5%),900.5%1115%; - ,150-350k,; -  - (0,Mature)3.0pp,56%; - ,7,UV,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_10"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_11"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":,,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_11"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ":30() : :,  : :,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_12"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_12"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": :  : ,,  :                                                                                      : -  :,,  : -   :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_13"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ": ? : ,  : ,  :  7,0.2pp(6.2%->6.4%);  ,,21%,top519%  : ,,21%,top519% 3:30() :  :, :,  :,  :, :,, :,,  :,, :,, :,,,   :,, :,, :,, :  :,,    :,    : ,    :, , :   :       :        : :    :    :           :      :           :       :       :       :      :        :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_13"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ":?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_14"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? : ? :   :   :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_14"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":                                (Will),   (Will),",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_15"
+    },
+    {
+      "question": "播数的主要影响因素是什么？",
+      "answer": ":? :    ( :) - : (  : ) -    :  (Will) :,  (), 4 :30()    : -  :        : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_15"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? : '': '': '': '' () : '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': ''; '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': '': ''",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_16"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":: : : :() :: :,  (), 4. :30() :: : : : :  : :   : : :  : : :        : : :         :           :       :       :     :        :        :         :                                              :     :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_16"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_17"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":  :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_17"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":  :   :   :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_18"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : , : , : , : ,, : ,  : ,   :           :            :        :                                    :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_18"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":,:,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_19"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":,,,  4: 1.",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_19"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":1,,25",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_22"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ":1,,25",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_22"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : ; : ; : ; :    () :   ; :     ;       ;               ;           ; ,                           :                                                                           :               .",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_23"
+    },
+    {
+      "question": "管控的主要影响因素是什么？",
+      "answer": ":1,,,; 3.",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_23"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_24"
+    },
+    {
+      "question": "管控的主要影响因素是什么？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_24"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": "分析显示：对大盘成材率起到正向拉升作用； - 24年政策下，对于90天以内的新公会并不会因为成材率而影响新主播的邀约管控。自1月以来，90天内产生流水的公会开始受新政管控影响，被管控公会的素人引入数量减少。对于招募且培养主播的公会，新素人引入数量持续增加，拉动成材率的上涨。 - 被负向管控后的公会，下一月的成材率有提升。 - 对于2月成材率的公会，3月共计管控4457家。这些公会的成材率从2月0.63%上涨...",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_25"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": "分析显示：对大盘成材率起到正向拉升作用； - 24年政策下，对于90天以内的新公会并不会因为成材率而影响新主播的邀约管控。自1月以来，90天内产生流水的公会开始受新政管控影响，被管控公会的素人引入数量减少。对于招募且培养主播的公会，新素人引入数量持续增加，拉动成材率的上涨。 - 被负向管控后的公会，下一月的成材率有提升。 - 对于2月成材率的公会，3月共计管控4457家。这些公会的成材率从2月0.63%上涨...",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_25"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": "- ,,,“,”,“,”",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_26"
+    },
+    {
+      "question": "开播的主要影响因素是什么？",
+      "answer": "- ,,,“,”,“,”                                                        “",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_26"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":,,,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_27"
+    },
+    {
+      "question": "专业的主要影响因素是什么？",
+      "answer": "- , ,                                                                                                                 ,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_27"
+    },
+    {
+      "question": "专业的主要影响因素是什么？",
+      "answer": ":                                               .",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_28"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ":,, :,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_28"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : () :  () :                 :  :                   :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_29"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? : , :     :     :       :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_29"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ":",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_30"
+    },
+    {
+      "question": "链接的主要影响因素是什么？",
+      "answer": ": : : ,,: ,,:       ()                                                        , : :  ($Mn) // CN Daily Revenue ($Mn) -  ($Mn)  https://aeolus-va.tiktok-row.net/#/dataQuery?appId=555232&id=1327375825&reportQuerySchemaKey=c7c04aec-d66b-487a-825f-47792ee222a9&rid=21215",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_30"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? :  :   : : : ()                  .: DS&DE:  ($Mn) * CN Daily Revenue ($Mn) - ($Mn)  https://aeolus-va.tiktok-row.net/#/dataQuery?appId=555232&id=1327375825&reportQuerySchemaKey=c7c04aec-d66b-487a-825f-47792ee222a9&rid=2121505&sid=1073373  // CN Revenue Proportion of Total -    // Number of New CNs -  : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_31"
+    },
+    {
+      "question": "链接的主要影响因素是什么？",
+      "answer": ": ? :         :  :      :  : :              :  :                                   :  :  :  :                                                    :  :    :   :    :   :  :  :                                     :  :    :  : :  :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_31"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_33"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ": ? : 05&sid=1073373      7,8     # of New CNs    7,8     7,8     # of Mature CNs",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_33"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ? : : ;     MTD;     MTDuv>=5,MTD; : 5     MTD,; : 5      MTD,; : 5             MTD,; : 5          / /     ,/               ,/     ,/",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_46"
+    },
+    {
+      "question": "活动的主要影响因素是什么？",
+      "answer": ": ? : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_46"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_47"
+    },
+    {
+      "question": "活动的主要影响因素是什么？",
+      "answer": ": ? :     MTD,: : 5           /   ,/        ,/    ,/            ,/",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_47"
+    }
+  ]
+}

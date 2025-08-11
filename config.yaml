@@ -1,0 +1,49 @@
+# Q&A Generation Pipeline Configuration
+
+# Document Processing
+document_processing:
+  chunk_size: 1000
+  chunk_overlap: 200
+  supported_formats: [".pdf", ".docx", ".txt", ".xlsx", ".csv"]
+  max_document_length: 10000
+
+# Question Generation
+question_generation:
+  model_name: "google/flan-t5-base"
+  max_questions_per_chunk: 3
+  question_types:
+    - "analytical"
+    - "comparative"
+    - "causal"
+    - "predictive"
+    - "descriptive"
+    - "evaluative"
+  temperature: 0.7
+  max_length: 100
+
+# Answer Generation
+answer_generation:
+  model_name: "google/flan-t5-base"
+  max_answer_length: 500
+  temperature: 0.7
+  min_relevance_score: 0.8
+
+# Quality Control
+quality:
+  min_question_quality: 0.7
+  min_answer_relevance: 0.8
+  confidence_threshold: 0.6
+
+# Output Settings
+output:
+  format: "json"
+  directory: "output"
+  include_metadata: true
+  include_confidence_scores: true
+
+# Performance
+performance:
+  batch_size: 1
+  use_gpu: true
+  max_workers: 4
+

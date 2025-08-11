@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T16:37:36.515757",
+    "total_qa_pairs": 3,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "What are the biggest trends in revenue for the second quarter of 2018?",
+      "answer": "[Region4]",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "/Users/bytedance/Documents/QA/example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "How many more followers had they had on Go-LIVE UV compared to all other regions?",
+      "answer": "83.6",
+      "question_type": "comparative",
+      "confidence": 0.8,
+      "source": "/Users/bytedance/Documents/QA/example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "In May, what was the quarterly revenue?",
+      "answer": "900",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "/Users/bytedance/Documents/QA/example_document.txt",
+      "chunk_id": "chunk_2"
+    }
+  ]
+}

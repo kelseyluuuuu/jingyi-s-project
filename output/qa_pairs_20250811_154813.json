@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T15:48:13.910010",
+    "total_qa_pairs": 3,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "What are the 2 regions that are ranked highest by PK penetration and how many are ranked by team members?",
+      "answer": "[RegionGroup4]",
+      "question_type": "descriptive",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "Which regions had a significant decline in PK penetration?",
+      "answer": "[RegionGroup4]",
+      "question_type": "analytical",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "How many regions have a significant drop in new team members?",
+      "answer": "[RegionGroup5]",
+      "question_type": "analytical",
+      "confidence": 0.8,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    }
+  ]
+}

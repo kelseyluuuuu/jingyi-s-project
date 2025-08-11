@@ -1,0 +1,179 @@
+TikTok Live Ops Monthly Review — June 2025
+
+TODO
+1. Revenue Tracking
+Explore reasonable traffic indicators: Analyze the correlation between “core creator–gifter pairs per GO–LIVE hour” and revenue, and build the supporting data infrastructure.
+
+[Region1]/[Region2]: Analyze the actual revenue impact of suspensions related to Hate.
+
+[Region3]/[Region4]: Add regional action items to boost the average PK sessions per capita for Mature~Pre-top creators.
+
+Web recharge: Gather Top 5 recharge channels by region; these need to be integrated into the platform.
+
+Track and analyze G3 creator decline: Investigate causes for the recent drop in creators achieving upward transition; [Region5]: Understand trends for “first LIVE” since 2025.
+
+2. Agency Operation
+For CNs with sustained zero revenue, accelerate clearance.
+
+Track the number of new local creator networks.
+
+Review the impact of [Region6]’s proactive recruitment control.
+
+Discuss fee policy–related items offline:
+
+Research on tasks for new CNs.
+
+Reasons why CNs fail to graduate.
+
+High payout ratio issues for CNs with declining revenue.
+
+Methods to assess whether the target for Task C is reasonable.
+
+3. Campaign
+Attribute reasons for the May decline in mature creator campaign participation.
+
+Iterate the monthly campaign metrics framework.
+
+To-Do Tracker
+Overall Review & Creator Operation
+Revenue attribution: Deep dive into the revenue stagnation issue of pre-top+ creators in [Region7], including their content.
+
+[Region7]:
+Pre-top+ creator attrition:
+
+Mainly due to fewer top creators: from ~50 at end-2024 down to ~30 now (↓47% YoY in count; ↓59% in revenue).
+
+Drop mainly occurred end-2024. Some top creators were suspended; most now go LIVE via secondary accounts, but income hasn’t recovered, traffic is lower than expected, and top gifters have left.
+
+Content quality:
+
+High-revenue LIVE rooms: Comparing [Region7] top creators with [ReferenceRegion1] & [ReferenceRegion2], poor-quality content rates aren’t significantly higher; ~5% of top creators have low quality.
+
+High-traffic LIVE rooms: Many contain low-value content (e.g., outdoors, news). Need to confirm with recommendation team if traffic caps can be applied.
+
+Watch UV:
+
+Analyze declines in [Region8]/[Region9]/[Region10]; assess how reduced total watch duration affects creators.
+
+Per hour watch duration: Declining since 2025 in [Region8]+[Region10]; stable in [Region9] overall, but drop for pre-top+.
+
+Valid watch UV per hour (>1 min): Down for mature+ creators in all three regions.
+
+Decline mainly due to fewer public feed cards; global feed cards also down since 2025.
+
+Impact of watch duration drop on supply:
+
+LT recall loss is slightly smaller for high-revenue creators (≥$300) than for low (<$0.5): latest global slice shows -3% vs. -4.7%.
+
+Creator transition:
+
+3/30–5/11: All tiers down from G0.
+
+5/11–5/24: G0 up; G4 flat with slight weekly increase.
+
+After 5/24: G3 & G4 down again—suspect traffic structure change.
+
+[Region11] pre-top+ UV increase:
+
+Department returned to revenue focus; more 1:1 follow-ups; pushed CNs to restore top creator GO-LIVE post-March carnival.
+
+CN Operation
+Disaggregate creator counts by relegation, retention, promotion per country; analyze how changes in graduation rate impact CN tiering. (Done offline)
+
+Graduation rate has risen since Jan 2025, partly from controlling invitations for new low-performing CNs.
+
+By region: [Region12] dropped Jan–Apr due to [Type] creator removals; rebounded in May.
+
+Rookie Milestone Bonus analysis:
+
+Rookie bonus payout ratio is positively correlated with rookie revenue share.
+
+Most CNs boost rookie intake to maximize task yield but at the cost of graduation rate.
+
+Common training actions: agent performance incentives + broadcaster activity rewards. These are one-off, low-amount, and low-priority for agents—so impact on process metrics is minimal.
+
+Campaign
+Optimize revenue/non-revenue campaign scheduling:
+
+Current label accuracy is limited (set manually at budget request stage).
+
+Reference [Region13] for most stable and impactful campaign rhythm: mature+ creators covered all month; revenue campaigns cluster at month-start/end.
+
+Participation patterns: mature+ join more revenue campaigns; mature– join more non-revenue or similar for both.
+
+Include CN-led campaigns in monthly report:
+
+CN-built campaigns now included from May.
+
+Coverage: 15% of CN broadcasters; avg. 1.6 events/person (lower than platform campaigns but higher participation rate).
+
+Inclusion boosted per-capita coverage by +8%, participation by +4.7%, and incremental campaign revenue by +7%.
+
+Language localization & auto coverage for uncovered markets:
+
+LLM translation to 50+ languages (with manual editing possible).
+
+Multi-region campaign models (resource sharing not yet supported).
+
+Mapping uncovered regions to larger operational groups.
+
+Promote coupon low redemption rate investigation:
+
+2C coupon redemption only 0.4% (dragged down by a single large low-redemption event). Removing it: ~16% redemption for 2C, 29% overall.
+
+Main reasons:
+
+Weak awareness of coupon benefits/use among creators.
+
+Poor targeting due to lack of user tags (e.g., strict data rules in [Region22]).
+
+CNs not allocating 44% of issued coupons.
+
+Next steps: education, add targeting tags, product reminders, and coupon management mechanism.
+
+Overall Review (5 min)
+May 2025 global target completion: 94.3%, avg. daily revenue +4.5% MoM; Q2 QTD target completion: 95.0%.
+
+Focus:
+
+Regions with strong MoM growth: [Region23]/[Region24]/[Region25].
+
+Slight MoM declines: [Region26]/[Region27].
+
+Long-term stagnant: [Region28].
+
+[Region25] (+17.6%):
+
+Excluding 5/21 recharge event, avg. daily revenue = $2.079M, +9.6% MoM; MTD target 89.6%, QTD 88.3%.
+
+Tiered Go-LIVE UV recovered to March levels by end-May.
+
+[Region6] (+7.5%):
+
+Growth driven by non-mature creators (117% explanation).
+
+Actions: creator education, GO-LIVE promotions, recruitment; Pretop+ tier revenue drop narrowed; May’s Top LIVE Legend event boosted average daily revenue.
+
+[Region24] (+14.9%):
+
+Growth mainly from non-CN non-mature, new & reactivated creators (42% & 32% explanation).
+
+Revenue activities: 520 creator ranking, sponsor ranking.
+
+Key Business Metrics
+Global & CN revenue up in May.
+
+Avg. daily GO-LIVE UV up for pretop+ & mature creators.
+
+First LIVE UV and per-hour watch UV down for G4+.
+
+Creator Operation Review (10 min)
+Key May Takeaways:
+
+GO-LIVE UV for G4~Mature: -0.3%.
+
+Main decreases from [Region29] (104%) & [Region27] (96%).
+
+Long-term PK penetration decline in G4~Mature across [RegionGroup4] ([Region30]/[Region31]/[Region32]/[Region33]/[Region7]).
+
+Significant drop in new team members for creators in [RegionGroup5] ([Region9]/[Region24]/[Region25]/[Region34]).

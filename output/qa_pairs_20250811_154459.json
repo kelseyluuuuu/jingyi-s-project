@@ -1,0 +1,157 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-11T15:44:59.937096",
+    "total_qa_pairs": 18,
+    "pipeline_config": {
+      "chunk_size": 1000,
+      "chunk_overlap": 200,
+      "max_questions_per_chunk": 3
+    }
+  },
+  "qa_pairs": [
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": "1.",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "营收的主要影响因素是什么？",
+      "answer": "-",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": ": ?",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_1"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ":? : ure+,EU; : - Mature+: - :Mature+7uv10%",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": "- ()3.0pp,56%;",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "主播如何影响业务表现？",
+      "answer": "7,UV,7",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_2"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ",,,",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_3"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ",Top&Pretop - 35 Top:mom-61.5%,UV(53.7%),(22%)",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_3"
+    },
+    {
+      "question": "主播如何影响业务表现？",
+      "answer": ": ? :|:|:|1:,|:",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_3"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": "-",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_4"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ".",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_4"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": "- ,,,“,”,“,”",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_4"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": "7,8      7,8        # New CNs matured for the first time  6, : 6,30  :30",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_5"
+    },
+    {
+      "question": "成材的主要影响因素是什么？",
+      "answer": ": ? : 05&sid=1073373  // CN Revenue Proportion of Total -     // # of New CNs -    // # of New CNs matured for the first time   6, :  6,30 :30    // # of Mature CNs  30   http://aeolus-va.tiktok-row.net/#/dataQuery?appId=555232&id=1657873347&sid=2231365",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_5"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": ":? : : :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_5"
+    },
+    {
+      "question": "公会的主要影响因素是什么？",
+      "answer": ": : : uery? appId=555232&id=16896713984&sid=2231365      \"\" |",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_6"
+    },
+    {
+      "question": "主播的主要影响因素是什么？",
+      "answer": ": ? appId=555232&id=1689671384&sid=2231365                            .appId=555232&id=1689671384&sid=2231365",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_6"
+    },
+    {
+      "question": "公会如何影响业务表现？",
+      "answer": ": ? : uery? . : uery? . : uery? . : uary? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? : uery? . : uery? : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? . : uery? :",
+      "question_type": "analytical",
+      "confidence": 0.6,
+      "source": "example_document.txt",
+      "chunk_id": "chunk_6"
+    }
+  ]
+}
